@@ -1,0 +1,10 @@
+
+# Unity cache and local editor files
+/Library/
+/Logs/
+/Temp/
+/UserSettings/
+/obj/
+/Build/
+/Builds/
+.DS_Store
